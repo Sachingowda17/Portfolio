@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Sachin M — MCA student at Chanakya University focused on Cybersecurity, featuring education, resume, and the Intelligent DNS Firewall project."
+  />
+  <title>Sachin M — MCA Student · Cybersecurity</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Sachin M — Return to top">
+        <span class="brand-mark" aria-hidden="true">SM</span>
+        <span class="brand-group">
+          <span class="brand-text">Sachin M</span>
+          <span class="brand-sub">MCA · Cybersecurity</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list" id="nav-menu">
+          <li><a class="nav-link active" href="#home" aria-current="location">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light ivory theme"
+          title="Toggle colour theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link active" href="#home" aria-current="location">Home</a></li>
+          <li><a class="mobile-nav-link" href="#about">About</a></li>
+          <li><a class="mobile-nav-link" href="#education">Education</a></li>
+          <li><a class="mobile-nav-link" href="#skills">Skills</a></li>
+          <li><a class="mobile-nav-link" href="#projects">Projects</a></li>
+          <li><a class="mobile-nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- ==================== 1. HOME / HERO ==================== -->
+    <section class="section hero-section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Master of Computer Applications (MCA) · Chanakya University</span>
+          </p>
+
+          <h1 id="hero-title" class="hero-title">
+            <span class="accent-text">Sachin M</span>
+          </h1>
+          <p class="hero-tagline">
+            MCA Student · Focused on Cybersecurity
+          </p>
+
+          <p class="hero-subtitle">
+            I am pursuing my <strong>Master of Computer Applications (MCA)</strong> at
+            <strong>Chanakya University</strong> in Bangalore, Karnataka, India. With a strong
+            academic foundation in computer applications and a focused career interest in
+            <strong>Cybersecurity</strong>, I am building practical security-oriented systems such as
+            <strong>Intelligent DNS Firewall</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Project</a>
+            <a
+              href="https://github.com/Sachingowda17"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="mailto:sachingowda7647@gmail.com" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email Me</span>
+            </a>
+          </div>
+
+          <dl class="hero-highlights">
+            <div class="highlight-item">
+              <dt>Programme</dt>
+              <dd>MCA · Chanakya University</dd>
+            </div>
+            <div class="highlight-item">
+              <dt>Location</dt>
+              <dd>Bangalore, Karnataka</dd>
+            </div>
+            <div class="highlight-item">
+              <dt>Career Interest</dt>
+              <dd>Cybersecurity</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-card" aria-label="Candidate snapshot">
+          <div class="hero-card-header">
+            <div class="avatar-placeholder" role="img" aria-label="Monogram avatar for Sachin M">
+              <span>SM</span>
+            </div>
+            <div>
+              <h2 class="hero-card-name">Sachin M</h2>
+              <p class="hero-card-role">MCA · Chanakya University</p>
+            </div>
+          </div>
+
+          <dl class="snapshot-list">
+            <div class="snapshot-row">
+              <dt>Career Interest</dt>
+              <dd>Cybersecurity</dd>
+            </div>
+            <div class="snapshot-row">
+              <dt>Featured Project</dt>
+              <dd>Intelligent DNS Firewall</dd>
+            </div>
+            <div class="snapshot-row">
+              <dt>Previous Degree</dt>
+              <dd class="tabular">BCA · 7.5 CGPA</dd>
+            </div>
+            <div class="snapshot-row">
+              <dt>Certification</dt>
+              <dd>Forage Cybersecurity Analyst</dd>
+            </div>
+            <div class="snapshot-row">
+              <dt>Location</dt>
+              <dd>Bangalore, Karnataka, India</dd>
+            </div>
+          </dl>
+
+          <div class="hero-card-footer">
+            <span class="footer-label">Direct Links</span>
+            <div class="social-row">
+              <a
+                href="https://github.com/Sachingowda17"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="chip-link"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="mailto:sachingowda7647@gmail.com" class="chip-link">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ==================== -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 / About</span>
+          <h2 id="about-title" class="section-title">Academic background &amp; cybersecurity focus</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p>
+              I am <strong>Sachin M</strong>, currently pursuing my
+              <strong>Master of Computer Applications (MCA)</strong> at
+              <strong>Chanakya University</strong>, based in
+              <strong>Bangalore, Karnataka, India</strong>. Prior to my postgraduate programme, I
+              completed my <strong>Bachelor of Computer Applications (BCA)</strong> with a
+              <strong>7.5 CGPA</strong> and my <strong>Second PUC</strong> with <strong>81%</strong>.
+            </p>
+            <p>
+              With a dedicated career interest in <strong>Cybersecurity</strong>, I have completed
+              the <strong>Forage Cybersecurity Analyst</strong> certification to strengthen my
+              analytical foundation. Alongside my academic studies, I am working on
+              <strong>Intelligent DNS Firewall</strong>, a DNS-based firewall and ad/tracker
+              blocking system designed to filter unwanted or restricted domains.
+            </p>
+
+            <div class="about-cta">
+              <a
+                href="assets/Sachin%20M%20Resume.pdf"
+                download="Sachin M Resume.pdf"
+                class="btn btn-primary"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a
+                href="assets/Sachin%20M%20Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <span>View Resume PDF ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-details reveal">
+            <div class="info-card">
+              <h3 class="card-heading">Personal Details</h3>
+              <dl class="detail-list">
+                <div class="detail-row">
+                  <dt>Name</dt>
+                  <dd>Sachin M</dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Programme</dt>
+                  <dd>MCA · Chanakya University</dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Previous Education</dt>
+                  <dd class="tabular">BCA (7.5 CGPA) · 2nd PUC (81%)</dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Career Interest</dt>
+                  <dd>Cybersecurity</dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Location</dt>
+                  <dd>Bangalore, Karnataka, India</dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Languages</dt>
+                  <dd>English, Kannada, Hindi</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. EDUCATION ==================== -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 / Education &amp; Certification</span>
+          <h2 id="education-title" class="section-title">Academic record</h2>
+          <p class="section-intro">
+            Verified academic qualifications and cybersecurity certification.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card timeline-card-featured">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-status">Postgraduate · Current</span>
+                  <h3 class="timeline-degree">Master of Computer Applications (MCA)</h3>
+                  <p class="timeline-school">Chanakya University · Bangalore, Karnataka, India</p>
+                </div>
+                <div class="timeline-meta-right">
+                  <span class="badge">Currently Pursuing</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Pursuing postgraduate studies in Computer Applications at Chanakya University with
+                a career interest in Cybersecurity.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-status">Undergraduate</span>
+                  <h3 class="timeline-degree">Bachelor of Computer Applications (BCA)</h3>
+                  <p class="timeline-school">Undergraduate Degree</p>
+                </div>
+                <div class="timeline-meta-right">
+                  <span class="badge">Completed</span>
+                  <span class="metric-pill tabular">CGPA: 7.5</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Completed the Bachelor of Computer Applications programme with a CGPA of 7.5.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-status">Pre-University</span>
+                  <h3 class="timeline-degree">Second PUC</h3>
+                  <p class="timeline-school">Pre-University Education</p>
+                </div>
+                <div class="timeline-meta-right">
+                  <span class="badge">Completed</span>
+                  <span class="metric-pill tabular">81%</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Completed Second PUC with an aggregate score of 81%.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-status">Certification</span>
+                  <h3 class="timeline-degree">Forage Cybersecurity Analyst</h3>
+                  <p class="timeline-school">Forage</p>
+                </div>
+                <div class="timeline-meta-right">
+                  <span class="badge">Completed</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Completed the Forage Cybersecurity Analyst certification aligned with a career focus in Cybersecurity.
+              </p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS ==================== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 / Skills</span>
+          <h2 id="skills-title" class="section-title">Focus areas &amp; technical foundation</h2>
+          <p class="section-intro">
+            Core focus areas grounded in academic study, certification, and active project work.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">SEC</span>
+              <div>
+                <h3>Cybersecurity</h3>
+                <p class="skill-sub">Primary career interest</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li><span>DNS Firewall &amp; Domain Filtering</span><span class="skill-level level-strong">Project</span></li>
+              <li><span>Ad &amp; Tracker Blocking Rules</span><span class="skill-level level-strong">Project</span></li>
+              <li><span>Cybersecurity Analysis</span><span class="skill-level">Forage Certified</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <div>
+                <h3>Systems &amp; Code</h3>
+                <p class="skill-sub">Repository &amp; academic stack</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li><span>Rust (DNS Server &amp; Filtering)</span><span class="skill-level level-strong">Project</span></li>
+              <li><span>DNS Protocol &amp; Packet Parsing</span><span class="skill-level">Project</span></li>
+              <li><span>Computer Applications</span><span class="skill-level">MCA / BCA</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">#!</span>
+              <div>
+                <h3>Communication &amp; Workflow</h3>
+                <p class="skill-sub">Collaboration &amp; languages</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li><span>Git &amp; GitHub</span><span class="skill-level level-strong">Workflow</span></li>
+              <li><span>English</span><span class="skill-level">Language</span></li>
+              <li><span>Kannada &amp; Hindi</span><span class="skill-level">Languages</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROJECTS ==================== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 / Projects</span>
+          <h2 id="projects-title" class="section-title">Featured project</h2>
+          <p class="section-intro">
+            Focused cybersecurity build hosted on GitHub.
+          </p>
+        </div>
+
+        <div class="projects-single" id="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-meta">
+                <span class="project-badge">Cybersecurity · DNS Firewall</span>
+                <span class="project-year">MIT License</span>
+              </div>
+              <h3 class="project-title">Intelligent DNS Firewall</h3>
+            </div>
+            <div class="project-body">
+              <p class="project-desc">
+                An <strong>Intelligent DNS Firewall and Ad/Tracker Blocking System</strong> implemented
+                in Rust. Building upon a first-principles DNS server implementation, it introduces
+                DNS firewall blocking rules powered by <code>blocklist.txt</code> to identify and
+                block unwanted, restricted, or tracking domains at the DNS resolution layer.
+              </p>
+
+              <ul class="tag-list" aria-label="Repository technologies and components">
+                <li class="tag">Rust</li>
+                <li class="tag">DNS Protocol</li>
+                <li class="tag">Ad/Tracker Blocking</li>
+                <li class="tag">blocklist.txt Rules</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/Sachingowda17/intelligent_dns_firewall"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT ==================== -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">05 / Contact</span>
+          <h2 id="contact-title" class="section-title">Get in touch</h2>
+          <p class="section-intro">
+            Reach out via email or explore my code on GitHub.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-card">
+              <h3 class="card-heading">Direct Contact Channels</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Email</span>
+                  <div class="contact-email-row">
+                    <a href="mailto:sachingowda7647@gmail.com" id="email-address" class="text-link">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                      </svg>
+                      <span>sachingowda7647@gmail.com</span>
+                    </a>
+                    <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address to clipboard">
+                      Copy
+                    </button>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-label">Location</span>
+                  <span>Bangalore, Karnataka, India</span>
+                </li>
+                <li>
+                  <span class="contact-label">Profiles</span>
+                  <div class="social-row">
+                    <a
+                      href="https://github.com/Sachingowda17"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="chip-link"
+                    >
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                        <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                      </svg>
+                      <span>github.com/Sachingowda17</span>
+                    </a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  autocomplete="name"
+                  aria-describedby="name-error"
+                  required
+                />
+                <span class="field-error" id="name-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  aria-describedby="email-error"
+                  required
+                />
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="subject">Subject <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Cybersecurity inquiry or collaboration"
+                aria-describedby="subject-error"
+                required
+              />
+              <span class="field-error" id="subject-error" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message..."
+                aria-describedby="message-error"
+                required
+              ></textarea>
+              <span class="field-error" id="message-error" role="alert"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p class="form-note">
+                Static demo: validates locally. Use direct email above for immediate delivery.
+              </p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Sachin M · MCA, Chanakya University.</p>
+      <a href="#top" class="text-link">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
